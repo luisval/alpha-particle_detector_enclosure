@@ -12,7 +12,6 @@ This repository documents the evolution of the enclosure design and provides the
 <img width="400" height="250" alt="DD74AA0F-60AE-4813-945F-60168F439CB6_1_201_a" src="https://github.com/user-attachments/assets/0c1f325f-004b-4b46-81a7-e792401ba856" />
 
 
-
 /////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 
 Enclosure Components
