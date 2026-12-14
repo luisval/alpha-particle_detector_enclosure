@@ -5,6 +5,6 @@ The design aims to house and protect the detector electronics in a compact, port
 
 The enclosure was designed using CAD and intended to be fabricated using fused filament fabrication (FFF) 3D printing.
 
-The detector electronics are based on the open-source [DIY Particle Detector project by OZEL]([url](https://github.com/ozel/DIY_particle_detector)).
+The detector electronics are based on the open-source DIY Particle Detector project by OZEL: https://github.com/ozel/DIY_particle_detector.
 
 This repository documents the evolution of the enclosure design and provides the corresponding 3D-printable STL files for each version.
