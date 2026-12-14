@@ -8,3 +8,39 @@ The enclosure was designed using CAD and intended to be fabricated using fused f
 The detector electronics are based on the open-source DIY Particle Detector project by OZEL: https://github.com/ozel/DIY_particle_detector.
 
 This repository documents the evolution of the enclosure design and provides the corresponding 3D-printable STL files for each version.
+
+/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+Enclosure Components
+
+All components are designed to be fabricated using FFF 3D printing. The provided STL files should be imported into a slicer software for preparation and printing.
+
+1. Master Case – Bottom
+
+File: Assembly Master Bottom.stl
+
+The bottom section of the main enclosure. It houses the detector assembly, including the removable PCB compartment and battery. It provides the main structural support for the detector and includes dedicated channels for cable routing and the power switch.
+
+2. Master Case – Top
+
+File: Assembly Master Top.stl
+
+The upper section of the main enclosure. It closes the housing and provides a protective cover for the internal components. It is designed to fit with the bottom section to form the main detector enclosure.
+
+3. PCB Compartment – Bottom
+
+File: Assembly PCB Bottom.stl
+
+The bottom section of the removable PCB compartment, designed to accommodate the detector electronics. This compartment is intended to be covered internally with aluminum foil to provide electromagnetic interference (EMI) shielding. The effectiveness of this shielding arrangement is still being tested and evaluated.
+
+4. PCB Compartment – Top
+
+File: Assembly PCB top.stl
+
+The cover of the removable PCB compartment. It closes the electronics housing and completes the enclosure intended for aluminum-foil shielding. The compartment can be removed from the main case to facilitate access to the electronics, maintenance, and future modifications.
+
+5. Photodiode Cover
+
+File: Photodiode Cover.stl
+
+A removable protective cover designed to fit over the photodiode area of the main enclosure. It protects the exposed silicon photodiode from physical damage when the detector is not in use. The cover should be removed during measurements to expose the photodiode to incoming alpha particles.
