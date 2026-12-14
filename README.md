@@ -8,7 +8,7 @@ The enclosure was designed using CAD and intended to be fabricated using fused f
 The detector electronics are based on the open-source DIY Particle Detector project by OZEL: https://github.com/ozel/DIY_particle_detector.
 
 This repository documents the evolution of the enclosure design and provides the corresponding 3D-printable STL files for each version.
-<img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/b229ba84-9d9a-47e2-a701-792389aa89bc" />
+<img width="400" height="250" alt="image" src="https://github.com/user-attachments/assets/b229ba84-9d9a-47e2-a701-792389aa89bc" />
 
 
 /////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
