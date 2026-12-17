@@ -49,3 +49,31 @@ The cover of the removable PCB compartment. It closes the electronics housing an
 File: Photodiode Cover.stl
 
 A removable protective cover designed to fit over the photodiode area of the main enclosure. It protects the exposed silicon photodiode from physical damage when the detector is not in use. The cover should be removed during measurements to expose the photodiode to incoming alpha particles.
+
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+3D Printing Settings
+
+The enclosure components were fabricated using an Original Prusa MK4S 3D printer and PLA filament.
+
+  -Material: PLA
+
+  -Printer: Original Prusa MK4S
+
+  -Nozzle diameter: 0.4 mm
+
+  -Layer height: 0.20 mm
+
+  -Nozzle temperature: 220 °C
+
+  -Bed temperature: 60 °C
+
+  -Infill density: 15%
+
+  -Supports: Organic supports enabled
+
+  -Brim: Disabled
+
+Nozzle recommendation: A 0.4 mm nozzle works for printing the enclosure. However, a 0.25 mm nozzle is recommended for better detail and dimensional accuracy, particularly for the threaded holes used to secure the PCB enclosure to the master enclosure.
+
+Estimated printing time: approximately 5 hours for the provided print job.
