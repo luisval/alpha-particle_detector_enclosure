@@ -77,3 +77,7 @@ The enclosure components were fabricated using an Original Prusa MK4S 3D printer
 Nozzle recommendation: A 0.4 mm nozzle works for printing the enclosure. However, a 0.25 mm nozzle is recommended for better detail and dimensional accuracy, particularly for the threaded holes used to secure the PCB enclosure to the master enclosure.
 
 Estimated printing time: approximately 5 hours for the provided print job.
+
+<img width="350" height="225" alt="image" src="https://github.com/user-attachments/assets/4a8edf98-40f1-4234-a9e9-7d9390985448" />
+
+
