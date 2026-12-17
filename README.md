@@ -52,13 +52,19 @@ A removable protective cover designed to fit over the photodiode area of the mai
 
 ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 
-3D Printing Settings
+3D Printing Files
 
-The enclosure components were fabricated using an Original Prusa MK4S 3D printer and PLA filament.
+The repository includes both pre-sliced G-code and STL files:
 
-  -Material: PLA
+  -G-code (.bgcode): A ready-to-print file generated for the Original Prusa MK4S using PLA, a 0.4 mm nozzle, and a 0.20 mm layer height. It is included for convenience.
+
+  -STL files (.stl): The individual enclosure components are provided as STL files, allowing users to import them into their preferred slicer and customize the printing settings.
+
+Recommended Printing Settings
 
   -Printer: Original Prusa MK4S
+
+  -Material: PLA
 
   -Nozzle diameter: 0.4 mm
 
@@ -68,15 +74,15 @@ The enclosure components were fabricated using an Original Prusa MK4S 3D printer
 
   -Bed temperature: 60 °C
 
-  -Infill density: 15%
+  -Infill density: 15% - 20%
 
   -Supports: Organic supports enabled
 
   -Brim: Disabled
 
-Nozzle recommendation: A 0.4 mm nozzle works for printing the enclosure. However, a 0.25 mm nozzle is recommended for better detail and dimensional accuracy, particularly for the threaded holes used to secure the PCB enclosure to the master enclosure.
+Nozzle recommendation: A 0.4 mm nozzle works for printing the enclosure. However, a 0.25 mm nozzle is recommended for improved detail and dimensional accuracy, particularly for the threaded holes used to attach the PCB enclosure to the master enclosure.
 
-Estimated printing time: approximately 5 hours for the provided print job.
+The provided G-code corresponds to the specific printing configuration above. Printing time and material consumption may vary depending on the printer and settings used.
 
 <img width="350" height="225" alt="image" src="https://github.com/user-attachments/assets/4a8edf98-40f1-4234-a9e9-7d9390985448" />
 
